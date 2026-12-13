@@ -13,6 +13,18 @@
       "photos": [
         {
           "image": "/medias/chambre-1-belleview.jpeg"
+        },
+        {
+          "image": "/medias/whatsapp-image-galet.jpeg"
+        },
+        {
+          "image": "/medias/whatsapp-image-galet2.jpeg"
+        },
+        {
+          "image": "/medias/whatsapp-image-galet3.jpeg"
+        },
+        {
+          "image": "/medias/whatsapp-image-galet4.jpeg"
         }
       ],
       "video": ""
@@ -30,6 +42,9 @@
         },
         {
           "image": "/medias/whatsapp-image-2026-12-14-at-06.17.58.jpeg"
+        },
+        {
+          "image": "/medias/whatsapp-image-océane.jpeg"
         }
       ],
       "video": ""
@@ -62,7 +77,7 @@
       "prix": 55000,
       "photos": [
         {
-          "image": "/medias/chambre-5.jpeg"
+          "image": "/medias/chambre-rivage.jpeg"
         }
       ],
       "video": ""
