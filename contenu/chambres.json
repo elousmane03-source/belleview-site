@@ -56,6 +56,9 @@
       "photos": [
         {
           "image": "/medias/chambre3.jpeg"
+        },
+        {
+          "image": "/medias/whatsapp-image-marine.jpeg"
         }
       ],
       "video": ""
@@ -93,6 +96,9 @@
       "photos": [
         {
           "image": "/medias/chambre-rivage.jpeg"
+        },
+        {
+          "image": "/medias/whatsapp-image-rivage.jpeg"
         }
       ],
       "video": ""
@@ -104,6 +110,21 @@
       "photos": [
         {
           "image": "/medias/chalbre-6.jpeg"
+        },
+        {
+          "image": "/medias/whatsapp-image-horizon.jpeg"
+        },
+        {
+          "image": "/medias/whatsapp-image-horizon1.jpeg"
+        },
+        {
+          "image": "/medias/whatsapp-image-horizon2.jpeg"
+        },
+        {
+          "image": "/medias/whatsapp-image-horizon3.jpeg"
+        },
+        {
+          "image": "/medias/whatsapp-image-horizon4.jpeg"
         }
       ],
       "video": ""
@@ -115,6 +136,12 @@
       "photos": [
         {
           "image": "/medias/chambre-7.jpeg"
+        },
+        {
+          "image": "/medias/whatsapp-image-alizé.jpeg"
+        },
+        {
+          "image": "/medias/whatsapp-image-alizé1.jpeg"
         }
       ]
     }
