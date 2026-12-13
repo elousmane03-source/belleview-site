@@ -144,6 +144,21 @@
           "image": "/medias/whatsapp-image-alizé1.jpeg"
         }
       ]
+    },
+    {
+      "nom": "Salle de conférence",
+      "description": "🏢 Salle de conférence – 20 places\n\n Donnez à vos idées l'espace qu'elles méritent ! Notre salle, pensée pour accueillir jusqu'à 20 personnes, allie confort, élégance et fonctionnalité pour faire de chaque réunion un moment productif.\n\n❄️ Lumineuse et climatisée, elle offre une ambiance professionnelle propice à la concentration et aux échanges.\n\n📺 Télévision\n📝 Tableau à écrire\n📶 Wi-Fi haut débit\n❄️ Climatisée\n\n🤝 Réunions d'équipe, séminaires, formations ou présentations clients : tout est prévu pour que vous vous concentriez sur l'essentiel, la réussite de votre événement.\n\n📅 Réservez dès maintenant et marquez les esprits !",
+      "photos": [
+        {
+          "image": "/medias/whatsapp-image-salle1.jpeg"
+        },
+        {
+          "image": "/medias/whatsapp-image-salle2.jpeg"
+        },
+        {
+          "image": "/medias/whatsapp-image-salle3.jpeg"
+        }
+      ]
     }
   ]
 }
