@@ -423,7 +423,6 @@ footer{background:var(--deep);color:rgba(255,255,255,.82)}
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </a>
       <a class="btn btn-outline" href="#carte">Voir la carte</a>
-      <a class="btn btn-outline" href="https://www.google.com/maps/place/BelleView/@14.6594194,-17.1929267,3a,75y,90t/data=!3m8!1e2!3m6!1sCIABIhDFVXXNTvkisAHfB4zajBjB!2e10!3e12!6shttps:%2F%2Flh3.googleusercontent.com%2Fgps-cs-s%2FANWiy9SSDBCx4Vo-JybN4rCrVhCh2DSxFVHA1RoJmK1IjDZueIn2is1OxCIcy1PqLWTpqHtHTEd2qifhHRiOVOM_wDd-fITl0eGGgxWCAhvr2382JSezPByJOiv_wsW-FjUW0ZqVhjC5XLVAufE%3Dw203-h270-k-no!7i1125!8i1500!4m11!1m2!2m1!1sRestaurants!3m7!1s0xec199001ba13b0d:0xde1a67b9962e27a!8m2!3d14.6593194!4d-17.1930777!10e5!15sCgtSZXN0YXVyYW50c1oNIgtyZXN0YXVyYW50c5IBEWJydW5jaF9yZXN0YXVyYW50mgEjQ2haRFNVaE5NRzluUzBWTE1qSnpOV1ZCZVdSZloyVlJFQUXgAQD6AQQIABBL!16s%2Fg%2F11wnp2sbmy?entry=ttu&amp;g_ep=EgoyMDI2MTExNy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">Visite 360°</a>
     </div>
     <div class="hero-meta">
       <span class="stars" aria-label="Note 4,5 sur 5">★★★★★</span>
@@ -754,7 +753,7 @@ footer{background:var(--deep);color:rgba(255,255,255,.82)}
         <div class="confirm-details" id="confirmDetails"></div>
         <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
           <a class="btn btn-terra" href="tel:+221784319999">Confirmer par téléphone</a>
-          <a class="btn btn-outline-dark" id="confirmMailBtn" href="mailto:Belleviewsendou@gmail.com">Ouvrir dans mon email</a>
+          <a class="btn btn-outline-dark" id="confirmMailBtn" href="/cdn-cgi/l/email-protection#96d4f3fafaf3e0fff3e1e5f3f8f2f9e3d6f1fbf7fffab8f5f9fb">Ouvrir dans mon email</a>
           <button class="btn btn-outline" style="color:var(--deep);border-color:var(--deep)" id="newReservationBtn">Nouvelle réservation</button>
         </div>
       </div>
@@ -878,7 +877,7 @@ footer{background:var(--deep);color:rgba(255,255,255,.82)}
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
 /* ══════════ NAV ══════════ */
 const nav = document.getElementById('navBar');
 const toTop = document.getElementById('toTop');
@@ -1120,5 +1119,6 @@ nlForm.addEventListener('submit', e => {
 <script>
 (function(){const nav=document.querySelector('.main-switch');if(!nav)return;const links=Array.from(nav.querySelectorAll('a'));const active=nav.querySelector('[aria-current="page"]');if(links.length!==2||!active)return;const track=document.createElement('span');track.className='switch-highlight';track.setAttribute('aria-hidden','true');nav.prepend(track);const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;function position(link){track.style.width=link.offsetWidth+'px';track.style.transform='translateX('+link.offsetLeft+'px)'}let from=null;try{from=sessionStorage.getItem('bv-switch-from');sessionStorage.removeItem('bv-switch-from')}catch(e){}const initial=links.find(a=>a.textContent.includes(from))||active;track.style.transition='none';position(initial);requestAnimationFrame(()=>requestAnimationFrame(()=>{track.style.transition='';position(active)}));links.forEach(link=>link.addEventListener('click',function(e){if(link===active)return;try{sessionStorage.setItem('bv-switch-from',active.textContent.includes('Restaurant')?'Restaurant':'Résidence')}catch(err){}if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0||reduced)return;e.preventDefault();position(link);setTimeout(()=>{location.href=link.href},350)}));window.addEventListener('resize',()=>position(active));})();
 </script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
