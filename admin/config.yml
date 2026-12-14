@@ -35,3 +35,18 @@ collections:
                 fields:
                   - {label: Image, name: image, widget: image}
               - {label: Vidéo, name: video, widget: file, required: false, media_library: {config: {multiple: false}}}
+      - name: formules_yendou
+        label: Formules Yendou
+        file: contenu/yendou.json
+        format: json
+        fields:
+          - label: Formules Yendou
+            name: formules
+            widget: list
+            required: false
+            fields:
+              - {label: Nom de la formule, name: nom, widget: string}
+              - {label: Description, name: description, widget: text, required: false}
+              - {label: Prix en FCFA, name: prix, widget: number, value_type: int, min: 0, required: false}
+              - {label: Précision du tarif (ex. par personne), name: unite, widget: string, required: false}
+              - {label: Photo, name: photo, widget: image, required: false}
