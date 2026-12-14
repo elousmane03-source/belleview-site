@@ -1,6 +1,7 @@
 backend:
   name: github
   repo: elousmane03-source/belleview-site
+    branch: main
     site_domain: belleview.netlify.app
 media_folder: "medias"
 public_folder: "/medias"
