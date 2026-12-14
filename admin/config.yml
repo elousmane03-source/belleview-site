@@ -2,9 +2,8 @@ backend:
   name: github
   repo: elousmane03-source/belleview-site
   branch: main
-  site_domain: belleview.netlify.app
-  base_url: https://api.netlify.com
-  auth_endpoint: auth
+  base_url: https://belleview-site.belleviewsendou.workers.dev
+  auth_endpoint: /auth
 media_folder: "medias"
 public_folder: "/medias"
 locale: fr
