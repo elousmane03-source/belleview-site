@@ -1,18 +1,18 @@
 {
   "formules": [
     {
-      "nom": "Accès piscine Résidence",
-      "description": "Accès à la piscine de la Résidence. Tarif adulte : 10 000 FCFA par adulte.",
-      "prix": 7500,
-      "unite": "enfant",
-      "photo": "/medias/yendou-acces-piscine.jpeg"
-    },
-    {
       "nom": "Yendou Résidence",
-      "description": "Accès piscine avec repas, boissons et dessert inclus.",
+      "description": "✓ Accès à la piscine de la Résidence.\n✓ Repas servi au bord de la piscine.",
       "prix": 25000,
       "unite": "personne",
       "photo": "/medias/yendou-residence.jpeg"
+    },
+    {
+      "nom": "Accès piscine Résidence",
+      "description": "Accès à la piscine de la Résidence.",
+      "prix": 7500,
+      "unite": "enfant",
+      "photo": "/medias/yendou-acces-piscine.jpeg"
     }
   ]
 }
